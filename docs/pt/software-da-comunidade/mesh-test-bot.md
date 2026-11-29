@@ -23,9 +23,30 @@ O bot precisa de um rádio Meshtastic já configurado com o canal de testes. Pod
 
 Como envia mensagens automaticamente, começa por um **canal privado de testes**. Combina antecipadamente qualquer teste num canal partilhado, para não criar tráfego inesperado para outras pessoas. A opção de limites menos restritivos do projeto destina-se apenas a testes em canais privados.
 
+## Canal de resultados no Telegram
+
+Existe um canal no Telegram onde quem instalou o Mesh Test Bot partilha os resultados dos testes. Um bot do canal, gerido pelo autor do projeto, publica automaticamente o relatório enviado por cada Mesh Test Bot.
+
+O canal é privado. Ao abrir a ligação, é feito um pedido de adesão, que fica a aguardar aprovação.
+
+- Ligação de convite: [Canal Mesh Test Bot no Telegram](https://t.me/+qXkHqLDhC-BlZjg8)
+- As instruções para ligar um Mesh Test Bot ao canal estão na mensagem afixada.
+
+Exemplo de um relatório publicado no canal:
+
+```text
+Reporter: lobo7 (!3a9c51d2) - Place: Setúbal - Sent: 3/3
+ACK | MTJ1 | 2   | Montijo        | RF
+ACK | SNT4 | 3-5 | Sintra         | RF
+ACK | LRA2 | 6   | Marinha Grande | RF
+```
+
+O nome do nó e o local de quem faz o teste ficam visíveis para todos os membros do canal.
+
 ## Ligações
 
 - [Apresentação e funcionalidades em português](https://cunhaax.github.io/mesh-test-bot/pt/)
 - [Guia para começar, em português](https://cunhaax.github.io/mesh-test-bot/pt/start.html)
+- [Canal de resultados no Telegram](https://t.me/+qXkHqLDhC-BlZjg8)
 - [Código, licença e documentação no GitHub](https://github.com/cunhaax/mesh-test-bot)
 - [Comunicar um problema ou sugerir uma melhoria ao autor](https://github.com/cunhaax/mesh-test-bot/issues)

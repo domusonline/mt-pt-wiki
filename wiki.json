@@ -18,7 +18,7 @@
         },
         {
           "title": "Software da Comunidade",
-          "pages": ["software-da-comunidade/mesh-test-bot", "software-da-comunidade/meshdeckweb", "software-da-comunidade/meshlog"]
+          "pages": ["software-da-comunidade/mesh-test-bot", "software-da-comunidade/meshdeckweb", "software-da-comunidade/meshlog", "software-da-comunidade/meshtastic-bridge-ble-tcp"]
         }
       ]
     }
